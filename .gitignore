@@ -1,0 +1,26 @@
+# build outputs
+out/
+unlock/build/
+*.EFI
+!docs/*.EFI
+*.efi
+*.obj
+*.map
+*.pe.json
+
+# private per-machine configuration
+unlock/port-machine.local.h
+
+# proprietary firmware assets and raw DMI/VBIOS dumps (never commit)
+assets/
+*.bcd
+PROM.BIN
+IMG??.BIN
+DIAG??.TXT
+
+# logs
+*.log
+
+# python
+__pycache__/
+*.pyc
